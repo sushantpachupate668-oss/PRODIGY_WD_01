@@ -1,0 +1,151 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 2.6;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: #2cb3d4;
+  color: #edecf0;
+}
+header .logo {
+  font-size: 35px;
+  font-weight: bold;
+}
+nav ul {
+  list-style: lower-latin;
+  display: flex;
+}
+nav ul li {
+  margin-left: 20px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 35px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: url('https://picsum.photos/1600/800') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.hero-text p {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #0a74da;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #064d9c;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+.services .service-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 20px;
+}
+.service-box {
+  flex: 1;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Contact Form */
+.contact form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact input, .contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.contact button {
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a74da;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: #0a74da;
+    position: absolute;
+    top: 60px;
+    right: 10%;
+    width: 200px;
+    border-radius: 5px;
+  }
+  nav ul li {
+    margin: 15px 0;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .services .service-container {
+    flex-direction: column;
+  }
+  .hero-text h1 {
+    font-size: 32px;
+  }
+}
